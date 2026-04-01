@@ -40,7 +40,7 @@
 ## Структура репозитория
 
 ```text
-doct24-test-assignment/
+QA_Test_Assignment_Pesotskaia_Olga/
 ├── README.md
 ├── .gitignore
 ├── task1-api-tests/

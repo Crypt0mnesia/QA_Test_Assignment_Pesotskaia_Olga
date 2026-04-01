@@ -1,0 +1,1460 @@
+{
+	"info": {
+		"_postman_id": "ad3ed341-2dff-41d4-a1ba-37331d28b707",
+		"name": "Doct24 API Tests",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "45565396",
+		"_collection_link": "https://olga-9054603.postman.co/workspace/64520173-4367-4575-83fd-0654f87bd6e3/collection/45565396-ad3ed341-2dff-41d4-a1ba-37331d28b707?action=share&source=collection_link&creator=45565396"
+	},
+	"item": [
+		{
+			"name": "Успешная регистрация нового пациента",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\t\t\n\"username\": \"ollypolly2001\",\t\t\n\"email\": \"ollypolly2001@gmail.com\",\t\t\n\"role\": \"patient\",\t\t\n\"password\": \"12Tests2026!\"\t\t\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}/api/users/create/",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"users",
+						"create",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "201 Created",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\t\t\n\"username\": \"ollypolly2001\",\t\t\n\"email\": \"ollypolly2001@gmail.com\",\t\t\n\"role\": \"patient\",\t\t\n\"password\": \"12Tests2026!\"\t\t\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/api/users/create/",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"users",
+								"create",
+								""
+							]
+						}
+					},
+					"status": "Created",
+					"code": 201,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Server",
+							"value": "nginx/1.18.0 (Ubuntu)"
+						},
+						{
+							"key": "Date",
+							"value": "Mon, 30 Mar 2026 06:28:08 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "123"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Vary",
+							"value": "Accept, origin"
+						},
+						{
+							"key": "Allow",
+							"value": "POST, OPTIONS"
+						},
+						{
+							"key": "X-DjangoQueryCount-Count",
+							"value": "10"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Referrer-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Cross-Origin-Opener-Policy",
+							"value": "same-origin"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"id\": \"d1515f35-7bf6-43e4-a35d-9115dad70512\",\n    \"username\": \"ollypolly2001\",\n    \"email\": \"ollypolly2001@gmail.com\",\n    \"role\": \"patient\"\n}"
+				}
+			]
+		},
+		{
+			"name": "Успешная отправка OTP-кода на зарегистрированный email",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"email\": \"ollypolly2001@gmail.com\"}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}/api/users/email_confirm/send_otp/",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"users",
+						"email_confirm",
+						"send_otp",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "201 Created",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\"email\": \"ollypolly2001@gmail.com\"}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/api/users/email_confirm/send_otp/",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"users",
+								"email_confirm",
+								"send_otp",
+								""
+							]
+						}
+					},
+					"status": "Created",
+					"code": 201,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Server",
+							"value": "nginx/1.18.0 (Ubuntu)"
+						},
+						{
+							"key": "Date",
+							"value": "Mon, 30 Mar 2026 06:30:04 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "70"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Vary",
+							"value": "Accept, origin"
+						},
+						{
+							"key": "Allow",
+							"value": "POST, OPTIONS"
+						},
+						{
+							"key": "X-DjangoQueryCount-Count",
+							"value": "7"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Referrer-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Cross-Origin-Opener-Policy",
+							"value": "same-origin"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"detail\": \"Новый OTP-код отправлен на почту.\"\n}"
+				}
+			]
+		},
+		{
+			"name": "Успешное подтверждение email по OTP-коду",
+			"request": {
+				"method": "PATCH",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"user\": {\n    \"email\": \"ollypolly2001@gmail.com\"\n  },\n  \"otp_code\": \"381923\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}/api/users/email_confirm/verify_otp/",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"users",
+						"email_confirm",
+						"verify_otp",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "200 ОК",
+					"originalRequest": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"user\": {\n    \"email\": \"ollypolly2001@gmail.com\"\n  },\n  \"otp_code\": \"381923\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/api/users/email_confirm/verify_otp/",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"users",
+								"email_confirm",
+								"verify_otp",
+								""
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Server",
+							"value": "nginx/1.18.0 (Ubuntu)"
+						},
+						{
+							"key": "Date",
+							"value": "Mon, 30 Mar 2026 06:35:01 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "85"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Vary",
+							"value": "Accept, origin"
+						},
+						{
+							"key": "Allow",
+							"value": "PATCH, OPTIONS"
+						},
+						{
+							"key": "X-DjangoQueryCount-Count",
+							"value": "7"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Referrer-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Cross-Origin-Opener-Policy",
+							"value": "same-origin"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"user\": {\n        \"email\": \"ollypolly2001@gmail.com\",\n        \"is_email_confirmed\": true\n    },\n    \"is_used\": true\n}"
+				}
+			]
+		},
+		{
+			"name": "Получение JWT-токена",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"const response = pm.response.json();",
+							"if (response.access) {",
+							"    pm.environment.set(\"access_token\", response.access);",
+							"    console.log(\"Токен сохранен\");",
+							"}"
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"email\":\"ollypolly2001@gmail.com\",\"password\":\"12Tests2026!\"}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}/api/auth/jwt/create/",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"auth",
+						"jwt",
+						"create",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "200 OK",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\"email\":\"ollypolly2001@gmail.com\",\"password\":\"12Tests2026!\"}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/api/auth/jwt/create/",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"auth",
+								"jwt",
+								"create",
+								""
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Server",
+							"value": "nginx/1.18.0 (Ubuntu)"
+						},
+						{
+							"key": "Date",
+							"value": "Mon, 30 Mar 2026 06:36:23 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "582"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Vary",
+							"value": "Accept, origin"
+						},
+						{
+							"key": "Allow",
+							"value": "POST, OPTIONS"
+						},
+						{
+							"key": "X-DjangoQueryCount-Count",
+							"value": "3"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Referrer-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Cross-Origin-Opener-Policy",
+							"value": "same-origin"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"refresh\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc3NjA2MjE4MywiaWF0IjoxNzc0ODUyNTgzLCJqdGkiOiJjMzg1MDVmNTllMmQ0ZTQ5OWQyNmRiMTE5ZjkwMWFjMSIsInVzZXJfaWQiOiJkMTUxNWYzNS03YmY2LTQzZTQtYTM1ZC05MTE1ZGFkNzA1MTIifQ.XBwRcGN0Al_-8ONOV2viaMjYWB9bUa96SBG1PZgfueM\",\n    \"access\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzc1NDU3MzgzLCJpYXQiOjE3NzQ4NTI1ODMsImp0aSI6ImJkZTc4NmExYjMxZDQ3ODY5M2I2OTJjMTUxYTgyNzg4IiwidXNlcl9pZCI6ImQxNTE1ZjM1LTdiZjYtNDNlNC1hMzVkLTkxMTVkYWQ3MDUxMiJ9.9M67OmoptPh4T0Pn2n-3IQWH7wHYo4lmGaCAzrIVWUA\"\n}"
+				}
+			]
+		},
+		{
+			"name": "Невозможно получить JWT-токен с неверным паролем",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"const response = pm.response.json();",
+							"if (response.access) {",
+							"    pm.environment.set(\"access_token\", response.access);",
+							"    console.log(\"Токен сохранен\");",
+							"}"
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"email\":\"ollypolly2001@gmail.com\",\"password\":\"wrong\"}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}/api/auth/jwt/create/",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"auth",
+						"jwt",
+						"create",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "401 Unauthorized",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\"email\":\"ollypolly2001@gmail.com\",\"password\":\"wrong\"}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/api/auth/jwt/create/",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"auth",
+								"jwt",
+								"create",
+								""
+							]
+						}
+					},
+					"status": "Unauthorized",
+					"code": 401,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Server",
+							"value": "nginx/1.18.0 (Ubuntu)"
+						},
+						{
+							"key": "Date",
+							"value": "Mon, 30 Mar 2026 06:38:30 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "64"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "WWW-Authenticate",
+							"value": "Bearer realm=\"api\""
+						},
+						{
+							"key": "Vary",
+							"value": "Accept, origin"
+						},
+						{
+							"key": "Allow",
+							"value": "POST, OPTIONS"
+						},
+						{
+							"key": "X-DjangoQueryCount-Count",
+							"value": "3"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Referrer-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Cross-Origin-Opener-Policy",
+							"value": "same-origin"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"detail\": \"Неверный логин и/или пароль.\"\n}"
+				}
+			]
+		},
+		{
+			"name": "Получение списка врачей и поиск первого врача со свободным временем приема",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"const response = pm.response.json();",
+							"const doctor = response.results?.find(d => d.free_reception_time?.length > 0);",
+							"if (doctor) {",
+							"    pm.environment.set(\"doctor_id\", doctor.id);",
+							"    pm.environment.set(\"free_time\", doctor.free_reception_time[0].reception_time);",
+							"}"
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "?spec_ids=1"
+				},
+				"url": {
+					"raw": "{{base_url}}/api/doctors/",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"doctors",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "200 OK",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "?spec_ids=1"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/doctors/",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"doctors",
+								""
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Server",
+							"value": "nginx/1.18.0 (Ubuntu)"
+						},
+						{
+							"key": "Date",
+							"value": "Mon, 30 Mar 2026 06:49:56 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "24160"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Vary",
+							"value": "Accept, origin"
+						},
+						{
+							"key": "Allow",
+							"value": "GET, HEAD, OPTIONS"
+						},
+						{
+							"key": "X-DjangoQueryCount-Count",
+							"value": "22"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Referrer-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Cross-Origin-Opener-Policy",
+							"value": "same-origin"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"count\": 33,\n    \"next\": \"https://api.test.telemed.doct24.com/api/doctors/?limit=14&offset=14\",\n    \"previous\": null,\n    \"results\": [\n        {\n            \"id\": \"8e81b7ca-d2e8-4ec3-be7c-289ae2d4dd6b\",\n            \"slug\": \"abaza-vlad-anesteziolog-virusolog\",\n            \"user\": {\n                \"id\": \"2aa4162e-9747-478c-8f52-0fd0baa38f48\",\n                \"username\": \"abazaxd\",\n                \"first_name\": \"Vlad\",\n                \"middle_name\": \"Тест\",\n                \"last_name\": \"Abaza\",\n                \"image_standart\": \"https://api.test.telemed.doct24.com/backend_media/image_standart/35_JvYzbxr.jpeg\"\n            },\n            \"specialization\": [\n                {\n                    \"id\": 20,\n                    \"name\": \"Анестезиолог\"\n                },\n                {\n                    \"id\": 44,\n                    \"name\": \"Вирусолог\"\n                }\n            ],\n            \"diagnosis_and_treatment\": \"Заболевание Гастрит (функциональная диспепсия), холецистит, язвенная болезнь желудка, язвенная болезнь двенадцатиперстной кишки, запор, колит, энтероколит, дискенезия желчевыводящих путей (ДЖВП), гастроэзофагеальная рефлюксная болезнь, эзофагит, панкреатит.\",\n            \"price\": 1000,\n            \"scientific_degree\": \"1\",\n            \"category\": \"2\",\n            \"education\": [\n                {\n                    \"id\": 5775,\n                    \"institution\": {\n                        \"name\": \"sdawdsadw\"\n                    },\n                    \"specialty\": {\n                        \"name\": \"sdawdsadw\"\n                    },\n                    \"graduation_year\": 2011,\n                    \"education_image\": \"https://api.test.telemed.doct24.com/backend_media/education_image/file_c1wJx8p.jpeg\",\n                    \"education_temp_id\": null\n                },\n                {\n                    \"id\": 5776,\n                    \"institution\": {\n                        \"name\": \"wasdawdsad\"\n                    },\n                    \"specialty\": {\n                        \"name\": \"sdawdsdaw\"\n                    },\n                    \"graduation_year\": 2014,\n                    \"education_image\": \"https://api.test.telemed.doct24.com/backend_media/education_image/file_Vt5FLJc.jpeg\",\n                    \"education_temp_id\": null\n                },\n                {\n                    \"id\": 5788,\n                    \"institution\": {\n                        \"name\": \"sadwdas\"\n                    },\n                    \"specialty\": {\n                        \"name\": \"sadwddssda\"\n                    },\n                    \"graduation_year\": 2012,\n                    \"education_image\": \"https://api.test.telemed.doct24.com/backend_media/education_image/file.jpeg\",\n                    \"education_temp_id\": null\n                }\n            ],\n            \"skills_improvement\": [\n                {\n                    \"id\": 5801,\n                    \"organization\": {\n                        \"name\": \"Organization\"\n                    },\n                    \"program\": {\n                        \"name\": \"Test\"\n                    },\n                    \"graduation_year\": 2014,\n                    \"skills_improvement_image\": \"\",\n                    \"skills_improvement_temp_id\": null\n                },\n                {\n                    \"id\": 5564,\n                    \"organization\": {\n                        \"name\": \"Test\"\n                    },\n                    \"program\": {\n                        \"name\": \"Test\"\n                    },\n                    \"graduation_year\": 2019,\n                    \"skills_improvement_image\": \"\",\n                    \"skills_improvement_temp_id\": null\n                },\n                {\n                    \"id\": 5565,\n                    \"organization\": {\n                        \"name\": \"Sadw\"\n                    },\n                    \"program\": {\n                        \"name\": \"Sadwdawd\"\n                    },\n                    \"graduation_year\": 2022,\n                    \"skills_improvement_image\": \"\",\n                    \"skills_improvement_temp_id\": null\n                },\n                {\n                    \"id\": 5566,\n                    \"organization\": {\n                        \"name\": \"Wdasdaw\"\n                    },\n                    \"program\": {\n                        \"name\": \"Asdawda\"\n                    },\n                    \"graduation_year\": 2020,\n                    \"skills_improvement_image\": \"\",\n                    \"skills_improvement_temp_id\": null\n                }\n            ],\n            \"work\": [\n                {\n                    \"id\": 13781,\n                    \"organization\": {\n                        \"name\": \"Organization\"\n                    },\n                    \"position\": {\n                        \"name\": \"Job1\"\n                    },\n                    \"work_from\": \"11.11.2012\",\n                    \"work_to\": null,\n                    \"until_now\": true,\n                    \"work_temp_id\": null\n                },\n                {\n                    \"id\": 13731,\n                    \"organization\": {\n                        \"name\": \"Organization\"\n                    },\n                    \"position\": {\n                        \"name\": \"Job\"\n                    },\n                    \"work_from\": \"11.11.2012\",\n                    \"work_to\": null,\n                    \"until_now\": true,\n                    \"work_temp_id\": null\n                },\n                {\n                    \"id\": 13782,\n                    \"organization\": {\n                        \"name\": \"Organization\"\n                    },\n                    \"position\": {\n                        \"name\": \"Job2\"\n                    },\n                    \"work_from\": \"11.11.2012\",\n                    \"work_to\": null,\n                    \"until_now\": true,\n                    \"work_temp_id\": null\n                },\n                {\n                    \"id\": 13721,\n                    \"organization\": {\n                        \"name\": \"test\"\n                    },\n                    \"position\": {\n                        \"name\": \"test\"\n                    },\n                    \"work_from\": \"11.12.2012\",\n                    \"work_to\": null,\n                    \"until_now\": true,\n                    \"work_temp_id\": null\n                },\n                {\n                    \"id\": 13733,\n                    \"organization\": {\n                        \"name\": \"test2\"\n                    },\n                    \"position\": {\n                        \"name\": \"test3\"\n                    },\n                    \"work_from\": \"11.11.2011\",\n                    \"work_to\": null,\n                    \"until_now\": true,\n                    \"work_temp_id\": null\n                }\n            ],\n            \"is_approved\": true,\n            \"rating_average\": 5,\n            \"seniority\": 67.9,\n            \"free_reception_time\": [],\n            \"nearest_reception_time\": \"\"\n        },\n        {\n            \"id\": \"613356ea-736b-42ca-8a0f-848562f76bb8\",\n            \"slug\": \"oshibkin-gliukanchik-virusolog-gematolog\",\n            \"user\": {\n                \"id\": \"f12b5778-ed18-411f-b40e-8f1deb43f490\",\n                \"username\": \"novyjvrach\",\n                \"first_name\": \"Глюканчик\",\n                \"middle_name\": \"Тест\",\n                \"last_name\": \"Ошибкин\",\n                \"image_standart\": \"https://api.test.telemed.doct24.com/backend_media/image_standart/avif1_2Ddpj7W.jpeg\"\n            },\n            \"specialization\": [\n                {\n                    \"id\": 44,\n                    \"name\": \"Вирусолог\"\n                },\n                {\n                    \"id\": 48,\n                    \"name\": \"Гематолог\"\n                }\n            ],\n            \"diagnosis_and_treatment\": \"ооо жужужу&4rdgb5675675*****@*@#&!@*!/*_)_!#@&454y4y455555tty&3r34fet45@@$\",\n            \"price\": 1000,\n            \"scientific_degree\": \"1\",\n            \"category\": \"3\",\n            \"education\": [\n                {\n                    \"id\": 5710,\n                    \"institution\": {\n                        \"name\": \"Основное образование\"\n                    },\n                    \"specialty\": {\n                        \"name\": \"Очень важная специальность\"\n                    },\n                    \"graduation_year\": 2000,\n                    \"education_image\": \"https://api.test.telemed.doct24.com/backend_media/education_image/%D0%BA%D0%BA%D0%BA_NFygKZA_qwgVV4S_8QlpqLJ_Wv0lgw8_9SsipbF_ytZ6231_Ytle2N3.jpeg\",\n                    \"education_temp_id\": null\n                }\n            ],\n            \"skills_improvement\": [\n                {\n                    \"id\": 5751,\n                    \"organization\": {\n                        \"name\": \"Второе повышение квалификации\"\n                    },\n                    \"program\": {\n                        \"name\": \"Доучил недоученное\"\n                    },\n                    \"graduation_year\": 2015,\n                    \"skills_improvement_image\": \"https://api.test.telemed.doct24.com/backend_media/skills_improvement_image/%D0%BA%D1%80%D0%BE%D1%88_QuhvrtG_J2Ax3jF_5oiwHT2_UGrwHOa_IdZPJRg_TZp3hUA_u7JCbXc_u_SRzbt2A.jpeg\",\n                    \"skills_improvement_temp_id\": null\n                },\n                {\n                    \"id\": 5749,\n                    \"organization\": {\n                        \"name\": \"Первое повышение квалификации\"\n                    },\n                    \"program\": {\n                        \"name\": \"Что-то повышал\"\n                    },\n                    \"graduation_year\": 1999,\n                    \"skills_improvement_image\": \"\",\n                    \"skills_improvement_temp_id\": null\n                }\n            ],\n            \"work\": [\n                {\n                    \"id\": 14548,\n                    \"organization\": {\n                        \"name\": \"Вторая работа\"\n                    },\n                    \"position\": {\n                        \"name\": \"Супер-рабочий\"\n                    },\n                    \"work_from\": \"01.06.2000\",\n                    \"work_to\": null,\n                    \"until_now\": true,\n                    \"work_temp_id\": null\n                },\n                {\n                    \"id\": 14549,\n                    \"organization\": {\n                        \"name\": \"Первая работа\"\n                    },\n                    \"position\": {\n                        \"name\": \"Рабочий\"\n                    },\n                    \"work_from\": \"01.11.2005\",\n                    \"work_to\": \"01.12.2021\",\n                    \"until_now\": false,\n                    \"work_temp_id\": null\n                },\n                {\n                    \"id\": 14550,\n                    \"organization\": {\n                        \"name\": \"Третья работа\"\n                    },\n                    \"position\": {\n                        \"name\": \"Топовый рабочий\"\n                    },\n                    \"work_from\": \"01.10.2022\",\n                    \"work_to\": \"01.05.2025\",\n                    \"until_now\": false,\n                    \"work_temp_id\": null\n                },\n                {\n                    \"id\": 14551,\n                    \"organization\": {\n                        \"name\": \"Ук\"\n                    },\n                    \"position\": {\n                        \"name\": \"Ку\"\n                    },\n                    \"work_from\": \"15.12.2005\",\n                    \"work_to\": \"16.12.2006\",\n                    \"until_now\": false,\n                    \"work_temp_id\": null\n                }\n            ],\n            \"is_approved\": false,\n            \"rating_average\": 0,\n            \"seniority\": 45.5,\n            \"free_reception_time\": [],\n            \"nearest_reception_time\": \"\"\n        },\n        {\n            \"id\": \"3e5aa536-2681-46a5-95c2-164378e613b4\",\n            \"slug\": \"petrov-pechionkin-egor-anesteziolog-reanimatolog\",\n            \"user\": {\n                \"id\": \"6df93612-0cdb-4fb6-952e-2ea4df13bbcf\",\n                \"username\": \"klim@32\",\n                \"first_name\": \"Егор\",\n                \"middle_name\": \"Тест\",\n                \"last_name\": \"Петров-Печёнкин\",\n                \"image_standart\": \"https://api.test.telemed.doct24.com/backend_media/image_standart/wepb_MxpIaoA_RbAjYY2.jpeg\"\n            },\n            \"specialization\": [\n                {\n                    \"id\": 20,\n                    \"name\": \"Анестезиолог\"\n                },\n                {\n                    \"id\": 14,\n                    \"name\": \"Реаниматолог\"\n                }\n            ],\n            \"diagnosis_and_treatment\": \"лечу много разнообразных заболеваний у людей ростом выше 180 см\",\n            \"price\": 5000,\n            \"scientific_degree\": \"0\",\n            \"category\": \"3\",\n            \"education\": [\n                {\n                    \"id\": 5465,\n                    \"institution\": {\n                        \"name\": \"Омский государственный медицинский университет\"\n                    },\n                    \"specialty\": {\n                        \"name\": \"Нефрология\"\n                    },\n                    \"graduation_year\": 1980,\n                    \"education_image\": \"https://api.test.telemed.doct24.com/backend_media/education_image/%D1%81%D0%B5%D1%80%D1%824_1_fYU1WsK_ozBYmQI_DRYZWl0.jpeg\",\n                    \"education_temp_id\": null\n                }\n            ],\n            \"skills_improvement\": [\n                {\n                    \"id\": 5454,\n                    \"organization\": {\n                        \"name\": \"Центр переподготовки медицинских кадров при Минздраве РФ\"\n                    },\n                    \"program\": {\n                        \"name\": \"Программа повышения квалификации по анестизеологии\"\n                    },\n                    \"graduation_year\": 2000,\n                    \"skills_improvement_image\": \"https://api.test.telemed.doct24.com/backend_media/skills_improvement_image/%D1%81%D0%B5%D1%80%D1%821_81YMyLs_65XQkdJ_pDLzeQQ.jpeg\",\n                    \"skills_improvement_temp_id\": null\n                }\n            ],\n            \"work\": [\n                {\n                    \"id\": 14535,\n                    \"organization\": {\n                        \"name\": \"Медцентр \\\"Доброе Сердце\\\"\"\n                    },\n                    \"position\": {\n                        \"name\": \"Кардиохирург\"\n                    },\n                    \"work_from\": \"01.06.2005\",\n                    \"work_to\": null,\n                    \"until_now\": true,\n                    \"work_temp_id\": null\n                },\n                {\n                    \"id\": 14536,\n                    \"organization\": {\n                        \"name\": \"Медцентр \\\"Булочкино\\\"\"\n                    },\n                    \"position\": {\n                        \"name\": \"Врач-нефролог\"\n                    },\n                    \"work_from\": \"01.01.1990\",\n                    \"work_to\": \"01.05.2005\",\n                    \"until_now\": false,\n                    \"work_temp_id\": null\n                }\n            ],\n            \"is_approved\": true,\n            \"rating_average\": 5,\n            \"seniority\": 36.2,\n            \"free_reception_time\": [],\n            \"nearest_reception_time\": \"\"\n        },\n        {\n            \"id\": \"a6c1c122-27ed-42b9-8e28-b683c8bf74cf\",\n            \"slug\": \"galimov-artem-anesteziolog-stomatolog\",\n            \"user\": {\n                \"id\": \"53c29821-296a-4e22-9001-c468c4230cbe\",\n                \"username\": \"Doct\",\n                \"first_name\": \"Artem\",\n                \"middle_name\": \"\",\n                \"last_name\": \"Galimov\",\n                \"image_standart\": \"\"\n            },\n            \"specialization\": [\n                {\n                    \"id\": 20,\n                    \"name\": \"Анестезиолог\"\n                },\n                {\n                    \"id\": 33,\n                    \"name\": \"Стоматолог\"\n                }\n            ],\n            \"diagnosis_and_treatment\": \"онкология\",\n            \"price\": 2500,\n            \"scientific_degree\": \"0\",\n            \"category\": \"0\",\n            \"education\": [\n                {\n                    \"id\": 5857,\n                    \"institution\": {\n                        \"name\": \"ММА\"\n                    },\n                    \"specialty\": {\n                        \"name\": \"ММА\"\n                    },\n                    \"graduation_year\": 2009,\n                    \"education_image\": \"https://api.test.telemed.doct24.com/backend_media/education_image/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82_20-01-2026_194802.jpeg\",\n                    \"education_temp_id\": \"\\\"e9e33b42-095f-4705-9ae0-a3c51ebfd3c5\\\"\"\n                }\n            ],\n            \"skills_improvement\": [],\n            \"work\": [\n                {\n                    \"id\": 14730,\n                    \"organization\": {\n                        \"name\": \"ММА\"\n                    },\n                    \"position\": {\n                        \"name\": \"Врач\"\n                    },\n                    \"work_from\": \"20.01.2000\",\n                    \"work_to\": null,\n                    \"until_now\": true,\n                    \"work_temp_id\": null\n                }\n            ],\n            \"is_approved\": true,\n            \"rating_average\": 5,\n            \"seniority\": 26.2,\n            \"free_reception_time\": [],\n            \"nearest_reception_time\": \"\"\n        },\n        {\n            \"id\": \"c63eebfc-7e99-4c98-935e-f3effd5215ca\",\n            \"slug\": \"petukhovv-ilia-bakteriolog-virusolog-genetik\",\n            \"user\": {\n                \"id\": \"190a6c38-e545-4b1c-9cb5-3ea6c26d6789\",\n                \"username\": \"alesya.student@gmail.com\",\n                \"first_name\": \"Илья\",\n                \"middle_name\": \"Тест\",\n                \"last_name\": \"Петуховв\",\n                \"image_standart\": \"https://api.test.telemed.doct24.com/backend_media/image_standart/%D0%B0%D0%B2%D0%B0%D1%82%D0%B0%D1%80_%D0%B2%D1%80%D0%B0%D1%87.jpeg\"\n            },\n            \"specialization\": [\n                {\n                    \"id\": 116,\n                    \"name\": \"Бактериолог\"\n                },\n                {\n                    \"id\": 44,\n                    \"name\": \"Вирусолог\"\n                },\n                {\n                    \"id\": 28,\n                    \"name\": \"Генетик\"\n                }\n            ],\n            \"diagnosis_and_treatment\": \"заболевание 1&заболевание 2\",\n            \"price\": 1701,\n            \"scientific_degree\": \"1\",\n            \"category\": \"3\",\n            \"education\": [\n                {\n                    \"id\": 5859,\n                    \"institution\": {\n                        \"name\": \"Учреждение №1\"\n                    },\n                    \"specialty\": {\n                        \"name\": \"РМАНПО\\\\nМосква\"\n                    },\n                    \"graduation_year\": 1999,\n                    \"education_image\": \"https://api.test.telemed.doct24.com/backend_media/education_image/%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC_XGezmL9_AhPhMti_eg7GMmI_Y6Wmb6U_4NtRkwx.jpeg\",\n                    \"education_temp_id\": \"\\\"567150f6-78a4-47df-bf8f-fb762f13bb42\\\"\"\n                }\n            ],\n            \"skills_improvement\": [\n                {\n                    \"id\": 5850,\n                    \"organization\": {\n                        \"name\": \"Хорошее учреждение\"\n                    },\n                    \"program\": {\n                        \"name\": \"Хорошая программа\"\n                    },\n                    \"graduation_year\": 2023,\n                    \"skills_improvement_image\": \"https://api.test.telemed.doct24.com/backend_media/skills_improvement_image/%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82_1_ijGbTkj_KgIHMa0_Sk0zHrr_ilKahnB.jpeg\",\n                    \"skills_improvement_temp_id\": \"\\\"dae9e1f1-4f7d-4f1c-815d-c838cb50a7c9\\\"\"\n                }\n            ],\n            \"work\": [\n                {\n                    \"id\": 14833,\n                    \"organization\": {\n                        \"name\": \"Больница № 1\"\n                    },\n                    \"position\": {\n                        \"name\": \"Должность 1\"\n                    },\n                    \"work_from\": \"01.08.2000\",\n                    \"work_to\": \"01.03.2005\",\n                    \"until_now\": false,\n                    \"work_temp_id\": null\n                },\n                {\n                    \"id\": 14834,\n                    \"organization\": {\n                        \"name\": \"Больница №2\"\n                    },\n                    \"position\": {\n                        \"name\": \"Должность 2\"\n                    },\n                    \"work_from\": \"01.04.2005\",\n                    \"work_to\": null,\n                    \"until_now\": true,\n                    \"work_temp_id\": null\n                }\n            ],\n            \"is_approved\": true,\n            \"rating_average\": 5,\n            \"seniority\": 25.6,\n            \"free_reception_time\": [],\n            \"nearest_reception_time\": \"\"\n        },\n        {\n            \"id\": \"fe336131-8da6-4d96-9c26-814ba7368685\",\n            \"slug\": \"house-gregory-infektsionist-nefrolog\",\n            \"user\": {\n                \"id\": \"5e524210-e3b2-44e9-a255-6d95df9eeecc\",\n                \"username\": \"House\",\n                \"first_name\": \"Gregory\",\n                \"middle_name\": \"Тестович\",\n                \"last_name\": \"House\",\n                \"image_standart\": \"https://api.test.telemed.doct24.com/backend_media/image_standart/1000064932.jpeg\"\n            },\n            \"specialization\": [\n                {\n                    \"id\": 16,\n                    \"name\": \"Инфекционист\"\n                },\n                {\n                    \"id\": 131,\n                    \"name\": \"Нефролог\"\n                }\n            ],\n            \"diagnosis_and_treatment\": \"All&Геморой\",\n            \"price\": 99999,\n            \"scientific_degree\": \"2\",\n            \"category\": \"3\",\n            \"education\": [\n                {\n                    \"id\": 5860,\n                    \"institution\": {\n                        \"name\": \"University of Michigan Medicine\"\n                    },\n                    \"specialty\": {\n                        \"name\": \"Нефролог\"\n                    },\n                    \"graduation_year\": 1984,\n                    \"education_image\": \"https://api.test.telemed.doct24.com/backend_media/education_image/images_1_himfdym_gaV5tNb_WvYQPsq_xpJeJEV_NByUr1X_UCyQ7Hd_qDYOedN_3b0gWm_S7FUnE7.jpeg\",\n                    \"education_temp_id\": \"\\\"bf0cdfdd-b631-4caa-8c2d-d306cc10271a\\\"\"\n                }\n            ],\n            \"skills_improvement\": [\n                {\n                    \"id\": 5851,\n                    \"organization\": {\n                        \"name\": \"Всемирная организация здравоохранения\"\n                    },\n                    \"program\": {\n                        \"name\": \"Инфекционные заболевания, микробиология\"\n                    },\n                    \"graduation_year\": 2015,\n                    \"skills_improvement_image\": \"https://api.test.telemed.doct24.com/backend_media/skills_improvement_image/sertifikat-VOZ-mikrobiologiya-e1612783475244_1CFM2kJ_sHkhbW9.jpeg\",\n                    \"skills_improvement_temp_id\": \"\\\"2f5e824b-5ae1-4e2f-acbe-4b21b94934aa\\\"\"\n                }\n            ],\n            \"work\": [\n                {\n                    \"id\": 14756,\n                    \"organization\": {\n                        \"name\": \"Госпиталь Принстон-Плейнсборо\"\n                    },\n                    \"position\": {\n                        \"name\": \"Руководитель отделения диагностической медицины\"\n                    },\n                    \"work_from\": \"16.11.2004\",\n                    \"work_to\": null,\n                    \"until_now\": true,\n                    \"work_temp_id\": null\n                }\n            ],\n            \"is_approved\": true,\n            \"rating_average\": 5,\n            \"seniority\": 21.4,\n            \"free_reception_time\": [],\n            \"nearest_reception_time\": \"\"\n        },\n        {\n            \"id\": \"cd92a390-3501-43ac-ab9c-5ed23749bfb2\",\n            \"slug\": \"akatov-denis-khirurg\",\n            \"user\": {\n                \"id\": \"0349e0a0-8a85-4760-95f4-83f95fa2c818\",\n                \"username\": \"denis\",\n                \"first_name\": \"Денис\",\n                \"middle_name\": \"Сергеевич\",\n                \"last_name\": \"Акатов\",\n                \"image_standart\": \"https://api.test.telemed.doct24.com/backend_media/image_standart/2023-12-14_13-44-24.jpeg\"\n            },\n            \"specialization\": [\n                {\n                    \"id\": 3,\n                    \"name\": \"Хирург\"\n                }\n            ],\n            \"diagnosis_and_treatment\": \"Врожденные пороки сердца&Дефект межпредсердной перегородки&ООО&ОАП&ДМЖП&ТФ&ОАС&АЛА&ДОСПЖ&ТМА&Операция Росса\",\n            \"price\": 3000,\n            \"scientific_degree\": \"1\",\n            \"category\": \"3\",\n            \"education\": [\n                {\n                    \"id\": 5840,\n                    \"institution\": {\n                        \"name\": \"ВГМА\"\n                    },\n                    \"specialty\": {\n                        \"name\": \"Лечебное дело\"\n                    },\n                    \"graduation_year\": 2003,\n                    \"education_image\": \"https://api.test.telemed.doct24.com/backend_media/education_image/Sarawan_logo_eng_b11UHbr_14xsx2t.jpeg\",\n                    \"education_temp_id\": \"\\\"6eca1fda-d00f-4c7a-9f7d-721314c8b856\\\"\"\n                }\n            ],\n            \"skills_improvement\": [],\n            \"work\": [\n                {\n                    \"id\": 14665,\n                    \"organization\": {\n                        \"name\": \"НМИЦ ССХ им. А.Н. Бакулева\"\n                    },\n                    \"position\": {\n                        \"name\": \"Врач сердчено-сосудистый хирург\"\n                    },\n                    \"work_from\": \"01.09.2005\",\n                    \"work_to\": null,\n                    \"until_now\": true,\n                    \"work_temp_id\": null\n                }\n            ],\n            \"is_approved\": true,\n            \"rating_average\": 0,\n            \"seniority\": 20.6,\n            \"free_reception_time\": [],\n            \"nearest_reception_time\": \"\"\n        },\n        {\n            \"id\": \"4f471131-f255-42b7-ae24-cdbefec5348d\",\n            \"slug\": \"virusolog\",\n            \"user\": {\n                \"id\": \"ab2a0fc9-2f0e-423b-b431-46efbefd3fa6\",\n                \"username\": \"Stepawka\",\n                \"first_name\": null,\n                \"middle_name\": null,\n                \"last_name\": null,\n                \"image_standart\": \"\"\n            },\n            \"specialization\": [\n                {\n                    \"id\": 44,\n                    \"name\": \"Вирусолог\"\n                }\n            ],\n            \"diagnosis_and_treatment\": \"2222\",\n            \"price\": 2222,\n            \"scientific_degree\": \"1\",\n            \"category\": \"1\",\n            \"education\": [\n                {\n                    \"id\": 5841,\n                    \"institution\": {\n                        \"name\": \"Санкт-Петербургский государственнный медицинский университет\"\n                    },\n                    \"specialty\": {\n                        \"name\": \"Стоматология\"\n                    },\n                    \"graduation_year\": 2004,\n                    \"education_image\": \"https://api.test.telemed.doct24.com/backend_media/education_image/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2025-12-16_134409385_wzn58F8_5ubLW1E_J6EZQff_HlIPjWR_f7TKuL_qfLDAoZ.jpeg\",\n                    \"education_temp_id\": \"\\\"fbb11c0a-187e-432b-8458-fda233d6e732\\\"\"\n                }\n            ],\n            \"skills_improvement\": [],\n            \"work\": [\n                {\n                    \"id\": 14663,\n                    \"organization\": {\n                        \"name\": \"Медцентр \\\"Доброе Сердце\\\"\"\n                    },\n                    \"position\": {\n                        \"name\": \"Стоматолог-терапевт\"\n                    },\n                    \"work_from\": \"01.08.2005\",\n                    \"work_to\": \"01.01.2023\",\n                    \"until_now\": false,\n                    \"work_temp_id\": null\n                }\n            ],\n            \"is_approved\": false,\n            \"rating_average\": 0,\n            \"seniority\": 17.4,\n            \"free_reception_time\": [],\n            \"nearest_reception_time\": \"\"\n        },\n        {\n            \"id\": \"4443c6af-0996-4cf0-95cd-ae05fa1717df\",\n            \"slug\": \"moidok-dok-gematolog\",\n            \"user\": {\n                \"id\": \"0363095c-196a-42b4-9611-07ddd6490ab5\",\n                \"username\": \"MyDoc\",\n                \"first_name\": \"Док\",\n                \"middle_name\": \"Тест\",\n                \"last_name\": \"Мойдок\",\n                \"image_standart\": \"https://api.test.telemed.doct24.com/backend_media/image_standart/npr.brightspotcdn.jpeg\"\n            },\n            \"specialization\": [\n                {\n                    \"id\": 48,\n                    \"name\": \"Гематолог\"\n                }\n            ],\n            \"diagnosis_and_treatment\": \"лор&вот такое&и даже такое&вот такое&лор\",\n            \"price\": 1200,\n            \"scientific_degree\": \"0\",\n            \"category\": \"3\",\n            \"education\": [\n                {\n                    \"id\": 5755,\n                    \"institution\": {\n                        \"name\": \"СанГу\"\n                    },\n                    \"specialty\": {\n                        \"name\": \"Лорен\"\n                    },\n                    \"graduation_year\": 2002,\n                    \"education_image\": \"https://api.test.telemed.doct24.com/backend_media/education_image/antonovka_4itizWY_HbosUei_dd53rYD_bLWulKx_Wo4LTkD_YsN7ZdH_3a0ssm7_dGk4D_evmIutQ.jpeg\",\n                    \"education_temp_id\": null\n                }\n            ],\n            \"skills_improvement\": [\n                {\n                    \"id\": 5779,\n                    \"organization\": {\n                        \"name\": \"МосГур\"\n                    },\n                    \"program\": {\n                        \"name\": \"Ас\"\n                    },\n                    \"graduation_year\": 2016,\n                    \"skills_improvement_image\": \"\",\n                    \"skills_improvement_temp_id\": null\n                }\n            ],\n            \"work\": [\n                {\n                    \"id\": 14526,\n                    \"organization\": {\n                        \"name\": \"Пк 3\"\n                    },\n                    \"position\": {\n                        \"name\": \"Доктор\"\n                    },\n                    \"work_from\": \"01.09.2009\",\n                    \"work_to\": null,\n                    \"until_now\": true,\n                    \"work_temp_id\": null\n                }\n            ],\n            \"is_approved\": true,\n            \"rating_average\": 0,\n            \"seniority\": 16.6,\n            \"free_reception_time\": [],\n            \"nearest_reception_time\": \"\"\n        },\n        {\n            \"id\": \"d3d6ac8c-131f-43ee-a6dd-bcca3e47fc3b\",\n            \"slug\": \"testov-bag-nevrolog\",\n            \"user\": {\n                \"id\": \"998de592-9530-4f46-bdfd-87fc339c91fa\",\n                \"username\": \"test_testov\",\n                \"first_name\": \"Баг\",\n                \"middle_name\": \"Тест\",\n                \"last_name\": \"Тестов\",\n                \"image_standart\": \"https://api.test.telemed.doct24.com/backend_media/image_standart/%D0%94%D0%BB%D1%8F_%D0%B0%D0%B2%D0%B0%D1%82%D0%B0%D1%80%D0%B0_%D0%B2%D1%80%D0%B0%D1%87%D0%B0_1_6nEZXqx.jpeg\"\n            },\n            \"specialization\": [\n                {\n                    \"id\": 2,\n                    \"name\": \"Невролог\"\n                }\n            ],\n            \"diagnosis_and_treatment\": \"со многими заболеваниями&можно долго перечислять\",\n            \"price\": 2026,\n            \"scientific_degree\": \"1\",\n            \"category\": \"3\",\n            \"education\": [\n                {\n                    \"id\": 5655,\n                    \"institution\": {\n                        \"name\": \"Российский университет медицины Министерства здравоохранения Российской Федерации\"\n                    },\n                    \"specialty\": {\n                        \"name\": \"Невролог\"\n                    },\n                    \"graduation_year\": 2009,\n                    \"education_image\": \"https://api.test.telemed.doct24.com/backend_media/education_image/%D1%84%D0%BE%D1%82%D0%BE_%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D0%B0_fKVclle_RZtPNuA_xatQ29m_wqkXC83_2uEEw73_nAKeVrx_G8ABNuu_Mh_tTWJgIF.jpeg\",\n                    \"education_temp_id\": null\n                }\n            ],\n            \"skills_improvement\": [\n                {\n                    \"id\": 5848,\n                    \"organization\": {\n                        \"name\": \"ФГБНУ «РОССИЙСКИЙ ЦЕНТР НЕВРОЛОГИИ И НЕЙРОНАУК»\"\n                    },\n                    \"program\": {\n                        \"name\": \"«АКАДЕМИЯ НЕВРОЛОГИИ»\"\n                    },\n                    \"graduation_year\": 2025,\n                    \"skills_improvement_image\": \"https://api.test.telemed.doct24.com/backend_media/skills_improvement_image/%D0%A1%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82_%D1%82%D0%B5%D1%80%D0%B0%D0%BF%D0%B5%D0%B2%D1%82%D0%B0_x9PKJWQ_TeAHVbf_waJ0h4d_90eTdng_8Oc7Hil_aiFMu5o.jpeg\",\n                    \"skills_improvement_temp_id\": \"\\\"bed798ad-d35e-42f2-94bb-81ff3eb06d88\\\"\"\n                }\n            ],\n            \"work\": [\n                {\n                    \"id\": 14736,\n                    \"organization\": {\n                        \"name\": \"Поликлиника №1\"\n                    },\n                    \"position\": {\n                        \"name\": \"Невролог\"\n                    },\n                    \"work_from\": \"01.03.2011\",\n                    \"work_to\": null,\n                    \"until_now\": true,\n                    \"work_temp_id\": null\n                }\n            ],\n            \"is_approved\": true,\n            \"rating_average\": 5,\n            \"seniority\": 15.1,\n            \"free_reception_time\": [],\n            \"nearest_reception_time\": \"\"\n        },\n        {\n            \"id\": \"115f45f0-c23b-4d75-95a1-7781fe89d087\",\n            \"slug\": \"pirozhkov-malinov-ginekolog\",\n            \"user\": {\n                \"id\": \"018ae0f6-56aa-43ae-b97d-982b5b2868ea\",\n                \"username\": \"Tina21\",\n                \"first_name\": \"Малинов\",\n                \"middle_name\": \"Тестов\",\n                \"last_name\": \"Пирожков\",\n                \"image_standart\": \"https://api.test.telemed.doct24.com/backend_media/image_standart/avatar.jpeg\"\n            },\n            \"specialization\": [\n                {\n                    \"id\": 9,\n                    \"name\": \"Гинеколог\"\n                }\n            ],\n            \"diagnosis_and_treatment\": \"гинеколог диагностирует и лечит воспалительные заболевания инфекции включая зппп гормональные нарушения заболевания шейки матки эрозии дисплазии доброкачественные новообразования миомы кисты а также нарушения репродуктивной функции такие как бесплодие и невынашивание беременности\",\n            \"price\": 2500,\n            \"scientific_degree\": \"1\",\n            \"category\": \"1\",\n            \"education\": [\n                {\n                    \"id\": 5787,\n                    \"institution\": {\n                        \"name\": \"Первый МГМУ им. И.М. Сеченова (Сеченовский Университет)\"\n                    },\n                    \"specialty\": {\n                        \"name\": \"Гинекология\"\n                    },\n                    \"graduation_year\": 2015,\n                    \"education_image\": \"https://api.test.telemed.doct24.com/backend_media/education_image/shablon-klev-club-ytcx-p-shabloni-diplom-ginekologa-6_mMFZOpj.jpeg\",\n                    \"education_temp_id\": \"\\\"6de68d9b-b7c7-4b7a-9d87-632c96a29535\\\"\"\n                }\n            ],\n            \"skills_improvement\": [],\n            \"work\": [\n                {\n                    \"id\": 14541,\n                    \"organization\": {\n                        \"name\": \"Поликлиника №2\"\n                    },\n                    \"position\": {\n                        \"name\": \"Гинеколог\"\n                    },\n                    \"work_from\": \"01.02.2015\",\n                    \"work_to\": null,\n                    \"until_now\": true,\n                    \"work_temp_id\": null\n                }\n            ],\n            \"is_approved\": true,\n            \"rating_average\": 0,\n            \"seniority\": 11.2,\n            \"free_reception_time\": [],\n            \"nearest_reception_time\": \"\"\n        },\n        {\n            \"id\": \"36c934b3-302d-45df-8cca-393f9c4b5398\",\n            \"slug\": \"kaktus-kaktus-dermatolog\",\n            \"user\": {\n                \"id\": \"f94b54cd-7c8d-426b-a83d-7429dab935a0\",\n                \"username\": \"Test1\",\n                \"first_name\": \"Кактус\",\n                \"middle_name\": \"Тест\",\n                \"last_name\": \"Кактус\",\n                \"image_standart\": \"\"\n            },\n            \"specialization\": [\n                {\n                    \"id\": 7,\n                    \"name\": \"Дерматолог\"\n                }\n            ],\n            \"diagnosis_and_treatment\": \"кожные заболевания\",\n            \"price\": 2000,\n            \"scientific_degree\": \"0\",\n            \"category\": \"0\",\n            \"education\": [\n                {\n                    \"id\": 5871,\n                    \"institution\": {\n                        \"name\": \"Первый МГМУ им. И.М. Сеченова (Сеченовский Университет)\"\n                    },\n                    \"specialty\": {\n                        \"name\": \"Дерматолог\"\n                    },\n                    \"graduation_year\": 2015,\n                    \"education_image\": \"https://api.test.telemed.doct24.com/backend_media/education_image/1a9427fa6cb70ed40f5a55e80b39a6eb.jpeg\",\n                    \"education_temp_id\": \"\\\"e977fded-8ff8-45a0-b626-ad9736d929fb\\\"\"\n                }\n            ],\n            \"skills_improvement\": [],\n            \"work\": [\n                {\n                    \"id\": 14763,\n                    \"organization\": {\n                        \"name\": \"Поликлиника №2\"\n                    },\n                    \"position\": {\n                        \"name\": \"Дерматолон\"\n                    },\n                    \"work_from\": \"01.02.2015\",\n                    \"work_to\": null,\n                    \"until_now\": true,\n                    \"work_temp_id\": null\n                }\n            ],\n            \"is_approved\": false,\n            \"rating_average\": 0,\n            \"seniority\": 11.2,\n            \"free_reception_time\": [],\n            \"nearest_reception_time\": \"\"\n        },\n        {\n            \"id\": \"e593ee18-e11c-430b-bad6-0653e2aca16c\",\n            \"slug\": \"otkeeva-anna-gastroenterolog-stomatolog\",\n            \"user\": {\n                \"id\": \"6b82e1f2-bea8-46cb-b8cc-a872a88e1e19\",\n                \"username\": \"ova\",\n                \"first_name\": \"Anna\",\n                \"middle_name\": \"Тест\",\n                \"last_name\": \"Otkeeva\",\n                \"image_standart\": \"https://api.test.telemed.doct24.com/backend_media/image_standart/file_1771192253099.jpeg\"\n            },\n            \"specialization\": [\n                {\n                    \"id\": 11,\n                    \"name\": \"Гастроэнтеролог\"\n                },\n                {\n                    \"id\": 33,\n                    \"name\": \"Стоматолог\"\n                }\n            ],\n            \"diagnosis_and_treatment\": \"чтото&12&wasser\",\n            \"price\": 12347,\n            \"scientific_degree\": \"0\",\n            \"category\": \"0\",\n            \"education\": [\n                {\n                    \"id\": 5664,\n                    \"institution\": {\n                        \"name\": \"NIU ITMO\"\n                    },\n                    \"specialty\": {\n                        \"name\": \"IND\"\n                    },\n                    \"graduation_year\": 2023,\n                    \"education_image\": \"https://api.test.telemed.doct24.com/backend_media/education_image/foto-mustertafel.pdf\",\n                    \"education_temp_id\": null\n                }\n            ],\n            \"skills_improvement\": [],\n            \"work\": [\n                {\n                    \"id\": 13641,\n                    \"organization\": {\n                        \"name\": \"НИУ ИТМО\"\n                    },\n                    \"position\": {\n                        \"name\": \"Inker\"\n                    },\n                    \"work_from\": \"01.11.2010\",\n                    \"work_to\": \"01.12.2020\",\n                    \"until_now\": false,\n                    \"work_temp_id\": null\n                }\n            ],\n            \"is_approved\": true,\n            \"rating_average\": 4.3,\n            \"seniority\": 10.1,\n            \"free_reception_time\": [],\n            \"nearest_reception_time\": \"\"\n        },\n        {\n            \"id\": \"2078fe50-9023-4446-91ce-87a6231d44d9\",\n            \"slug\": \"dekster-morgan-anesteziolog-psikhiatr\",\n            \"user\": {\n                \"id\": \"96731458-ffa3-46c0-b1ef-bd347077c55f\",\n                \"username\": \"danila\",\n                \"first_name\": \"Морган\",\n                \"middle_name\": \"Тест\",\n                \"last_name\": \"Декстер\",\n                \"image_standart\": \"https://api.test.telemed.doct24.com/backend_media/image_standart/dexter_ava.jpeg\"\n            },\n            \"specialization\": [\n                {\n                    \"id\": 20,\n                    \"name\": \"Анестезиолог\"\n                },\n                {\n                    \"id\": 45,\n                    \"name\": \"Психиатр\"\n                }\n            ],\n            \"diagnosis_and_treatment\": \"депресия\",\n            \"price\": 1500,\n            \"scientific_degree\": \"2\",\n            \"category\": \"2\",\n            \"education\": [\n                {\n                    \"id\": 5809,\n                    \"institution\": {\n                        \"name\": \"РосНОУ\"\n                    },\n                    \"specialty\": {\n                        \"name\": \"Психиатр\"\n                    },\n                    \"graduation_year\": 1999,\n                    \"education_image\": \"https://api.test.telemed.doct24.com/backend_media/education_image/nebo_luna_samolet_155881_1920x1080_5BLm6f6_7HeajI8_cQy9bbC_sJHMPTB_iVfy_AXd9eWX.jpeg\",\n                    \"education_temp_id\": \"\\\"3bfe6f9c-4b4d-478f-acd7-040f238d965c\\\"\"\n                }\n            ],\n            \"skills_improvement\": [],\n            \"work\": [\n                {\n                    \"id\": 14767,\n                    \"organization\": {\n                        \"name\": \"ВОГННЕ\"\n                    },\n                    \"position\": {\n                        \"name\": \"Психиатр\"\n                    },\n                    \"work_from\": \"20.02.2002\",\n                    \"work_to\": \"22.02.2010\",\n                    \"until_now\": false,\n                    \"work_temp_id\": null\n                }\n            ],\n            \"is_approved\": true,\n            \"rating_average\": 4.6,\n            \"seniority\": 8,\n            \"free_reception_time\": [],\n            \"nearest_reception_time\": \"\"\n        }\n    ]\n}"
+				}
+			]
+		},
+		{
+			"name": "Получить карточку врача",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}/api/doctors/{{doctor_id}}/",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"doctors",
+						"{{doctor_id}}",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "200 OK",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/api/doctors/{{doctor_id}}/",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"doctors",
+								"{{doctor_id}}",
+								""
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Server",
+							"value": "nginx/1.18.0 (Ubuntu)"
+						},
+						{
+							"key": "Date",
+							"value": "Mon, 30 Mar 2026 06:50:16 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "1351"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Vary",
+							"value": "Accept, origin"
+						},
+						{
+							"key": "Allow",
+							"value": "GET, PATCH, HEAD, OPTIONS"
+						},
+						{
+							"key": "X-DjangoQueryCount-Count",
+							"value": "7"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Referrer-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Cross-Origin-Opener-Policy",
+							"value": "same-origin"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"id\": \"2078fe50-9023-4446-91ce-87a6231d44d9\",\n    \"slug\": \"dekster-morgan-anesteziolog-psikhiatr\",\n    \"user\": {\n        \"id\": \"96731458-ffa3-46c0-b1ef-bd347077c55f\",\n        \"username\": \"danila\",\n        \"email\": \"danidagosudarev@gmail.com\",\n        \"phone\": \"+79166819817\",\n        \"first_name\": \"Морган\",\n        \"middle_name\": \"Тест\",\n        \"last_name\": \"Декстер\",\n        \"date_birth\": \"03.10.1973\",\n        \"sex\": \"М\",\n        \"city\": \"Владикавказ\",\n        \"image_standart\": \"https://api.test.telemed.doct24.com/backend_media/image_standart/dexter_ava.jpeg\"\n    },\n    \"specialization\": [\n        {\n            \"id\": 20,\n            \"name\": \"Анестезиолог\"\n        },\n        {\n            \"id\": 45,\n            \"name\": \"Психиатр\"\n        }\n    ],\n    \"diagnosis_and_treatment\": \"депресия\",\n    \"price\": 1500,\n    \"scientific_degree\": \"2\",\n    \"category\": \"2\",\n    \"education\": [\n        {\n            \"id\": 5809,\n            \"institution\": {\n                \"name\": \"РосНОУ\"\n            },\n            \"specialty\": {\n                \"name\": \"Психиатр\"\n            },\n            \"graduation_year\": 1999,\n            \"education_image\": \"https://api.test.telemed.doct24.com/backend_media/education_image/nebo_luna_samolet_155881_1920x1080_5BLm6f6_7HeajI8_cQy9bbC_sJHMPTB_iVfy_AXd9eWX.jpeg\",\n            \"education_temp_id\": \"\\\"3bfe6f9c-4b4d-478f-acd7-040f238d965c\\\"\"\n        }\n    ],\n    \"skills_improvement\": [],\n    \"work\": [\n        {\n            \"id\": 14767,\n            \"organization\": {\n                \"name\": \"ВОГННЕ\"\n            },\n            \"position\": {\n                \"name\": \"Психиатр\"\n            },\n            \"work_from\": \"20.02.2002\",\n            \"work_to\": \"22.02.2010\",\n            \"until_now\": false,\n            \"work_temp_id\": null\n        }\n    ],\n    \"is_approved\": true,\n    \"rating_average\": 4.6,\n    \"seniority\": 8,\n    \"free_reception_time\": [],\n    \"nearest_reception_time\": \"\"\n}"
+				}
+			]
+		},
+		{
+			"name": "Невозможно создать консультацию (с токеном)  без свободного времени",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"const response = pm.response.json();",
+							"if (response.id) {",
+							"    pm.environment.set(\"consultation_id\", response.id);",
+							"    console.log(\"consultation_id сохранен: \" + response.id);",
+							"}"
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"doctor\": \"{{doctor_id}}\",\n    \"consultation_time\": \"{{free_time}}\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}/api/consultations/",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"consultations",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "400 Bad Request",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"doctor\": \"{{doctor_id}}\",\n    \"consultation_time\": \"{{free_time}}\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/api/consultations/",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"consultations",
+								""
+							]
+						}
+					},
+					"status": "Bad Request",
+					"code": 400,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Server",
+							"value": "nginx/1.18.0 (Ubuntu)"
+						},
+						{
+							"key": "Date",
+							"value": "Mon, 30 Mar 2026 07:47:14 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "98"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Vary",
+							"value": "Accept, origin"
+						},
+						{
+							"key": "Allow",
+							"value": "GET, POST, HEAD, OPTIONS"
+						},
+						{
+							"key": "X-DjangoQueryCount-Count",
+							"value": "6"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Referrer-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Cross-Origin-Opener-Policy",
+							"value": "same-origin"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"consultation_time\": [\n        \"Этого времени нет в расписании доктора.\"\n    ]\n}"
+				}
+			]
+		},
+		{
+			"name": "Невозможно создать консультацию без токена",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"doctor\": \"{{doctor_id}}\",\n    \"consultation_time\": \"{{free_time}}\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}/api/consultations/",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"consultations",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "401 Unauthorized",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"doctor\": \"{{doctor_id}}\",\n    \"consultation_time\": \"{{free_time}}\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/api/consultations/",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"consultations",
+								""
+							]
+						}
+					},
+					"status": "Unauthorized",
+					"code": 401,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Server",
+							"value": "nginx/1.18.0 (Ubuntu)"
+						},
+						{
+							"key": "Date",
+							"value": "Mon, 30 Mar 2026 07:50:10 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "58"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "WWW-Authenticate",
+							"value": "Bearer realm=\"api\""
+						},
+						{
+							"key": "Vary",
+							"value": "Accept, origin"
+						},
+						{
+							"key": "Allow",
+							"value": "GET, POST, HEAD, OPTIONS"
+						},
+						{
+							"key": "X-DjangoQueryCount-Count",
+							"value": "0"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Referrer-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Cross-Origin-Opener-Policy",
+							"value": "same-origin"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"detail\": \"Authentication credentials were not provided.\"\n}"
+				}
+			]
+		},
+		{
+			"name": "Проверка информация о пациенте",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"const response = pm.response.json();",
+							"",
+							"if (response.user && response.user.id) {",
+							"    pm.environment.set(\"user_id\", response.user.id);",
+							"    console.log(\"user.id сохранен: \" + response.user.id);",
+							"} else {",
+							"    console.log(\"user.id не найден в ответе\");",
+							"}"
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/api/patients/me/",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"patients",
+						"me",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "200 OK",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/api/patients/me/",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"patients",
+								"me",
+								""
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Server",
+							"value": "nginx/1.18.0 (Ubuntu)"
+						},
+						{
+							"key": "Date",
+							"value": "Mon, 30 Mar 2026 07:51:35 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "176"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Vary",
+							"value": "Accept, origin"
+						},
+						{
+							"key": "Allow",
+							"value": "GET"
+						},
+						{
+							"key": "X-DjangoQueryCount-Count",
+							"value": "3"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Referrer-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Cross-Origin-Opener-Policy",
+							"value": "same-origin"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"id\": \"19835dbc-86e9-47ca-af90-4530e04a13e0\",\n    \"user\": {\n        \"id\": \"d1515f35-7bf6-43e4-a35d-9115dad70512\",\n        \"username\": \"ollypolly2001\",\n        \"email\": \"ollypolly2001@gmail.com\",\n        \"role\": \"patient\"\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "Успешное получение профиля текущего авторизованного пациента",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}/api/consultations/",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"consultations",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "200 OK",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/api/consultations/",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"consultations",
+								""
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Server",
+							"value": "nginx/1.18.0 (Ubuntu)"
+						},
+						{
+							"key": "Date",
+							"value": "Mon, 30 Mar 2026 07:53:04 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "52"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Vary",
+							"value": "Accept, origin"
+						},
+						{
+							"key": "Allow",
+							"value": "GET, POST, HEAD, OPTIONS"
+						},
+						{
+							"key": "X-DjangoQueryCount-Count",
+							"value": "2"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Referrer-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Cross-Origin-Opener-Policy",
+							"value": "same-origin"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"count\": 0,\n    \"next\": null,\n    \"previous\": null,\n    \"results\": []\n}"
+				}
+			]
+		},
+		{
+			"name": "Удаление пользователя",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/api/users/delete/{{user_id}}/",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"users",
+						"delete",
+						"{{user_id}}",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "204 No Content",
+					"originalRequest": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/api/users/delete/{{user_id}}/",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"users",
+								"delete",
+								"{{user_id}}",
+								""
+							]
+						}
+					},
+					"status": "No Content",
+					"code": 204,
+					"_postman_previewlanguage": "plain",
+					"header": [
+						{
+							"key": "Server",
+							"value": "nginx/1.18.0 (Ubuntu)"
+						},
+						{
+							"key": "Date",
+							"value": "Mon, 30 Mar 2026 06:25:29 GMT"
+						},
+						{
+							"key": "Content-Length",
+							"value": "0"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Vary",
+							"value": "Accept, origin"
+						},
+						{
+							"key": "Allow",
+							"value": "DELETE, OPTIONS"
+						},
+						{
+							"key": "X-DjangoQueryCount-Count",
+							"value": "27"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Referrer-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Cross-Origin-Opener-Policy",
+							"value": "same-origin"
+						}
+					],
+					"cookie": [],
+					"body": null
+				}
+			]
+		}
+	]
+}
